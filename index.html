@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="contact-drawer" id="contactDrawer" aria-label="Contact panel">
+    <button class="drawer-close" type="button" aria-label="Close contact panel" data-close-contact>&times;</button>
+    <h2>CONTACT</h2>
+    <a class="contact-item" id="mailLink" href="#">
+      <span class="contact-icon" aria-hidden="true">@</span>
+      <span id="mailText"></span>
+    </a>
+    <a class="contact-item" id="instagramLink" href="#" target="_blank" rel="noreferrer">
+      <span class="contact-icon" aria-hidden="true">IG</span>
+      <span id="instagramText"></span>
+    </a>
+    <div class="contact-item">
+      <span class="contact-icon" aria-hidden="true">WX</span>
+      <span id="wechatText"></span>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <a class="logo-box" href="#" aria-label="Back to top">
+      <img src="assets/logo.svg" alt="Portfolio logo" />
+    </a>
+
+    <nav class="header-actions" aria-label="Header actions">
+      <button class="text-button" type="button" data-open-contact>CONTACT</button>
+      <div class="lang-switch" aria-label="Language switch">
+        <button class="lang-button is-active" type="button" data-lang="en">EN</button>
+        <span aria-hidden="true">|</span>
+        <button class="lang-button" type="button" data-lang="zh">中文</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-inner">
+        <h1 id="heroTitle">YOUR NAME</h1>
+        <p id="heroText"></p>
+        <div class="hero-divider" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="projects-wrapper" aria-label="Project gallery">
+      <div class="grid" id="projectGrid"></div>
+    </section>
+  </main>
+
+  <script src="category-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
